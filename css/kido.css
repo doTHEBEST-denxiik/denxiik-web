@@ -232,6 +232,10 @@
 .kido-art-22 { --r: -4deg; animation-delay: -13.2s; margin-top: 22px; }
 .kido-art-23 { --r: 4deg;  animation-delay: -14s; }
 .kido-art-24 { --r: -4deg; animation-delay: -14.8s; margin-top: 22px; }
+.kido-art-25 { --r: -3deg; animation-delay: -15.6s; }
+.kido-art-26 { --r: 5deg;  animation-delay: -16.4s; margin-top: 22px; }
+.kido-art-27 { --r: -4deg; animation-delay: -17.2s; }
+.kido-art-28 { --r: 4deg;  animation-delay: -18s; margin-top: 22px; }
 
 @keyframes kidoFloat {
     0%, 100% { transform: translateY(0) rotate(var(--r, 0deg)); }
@@ -876,6 +880,7 @@
 }
 .kido-status-live { color: #137a45; background: #dff7ea; }
 .kido-status-soon { color: #b3541f; background: #ffeedd; }
+.kido-status-idea { color: #5b4aa8; background: #ece8ff; }
 
 @media (max-width: 600px) {
     .kido-chips { position: static; justify-content: flex-start; }
