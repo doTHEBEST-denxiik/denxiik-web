@@ -256,6 +256,7 @@
 .kido-art-46 { --r: -2deg; animation-delay: -34.1s; }
 .kido-art-47 { --r: 3deg; animation-delay: -34.9s; }
 .kido-art-48 { --r: -2deg; animation-delay: -35.7s; }
+.kido-art-49 { --r: 2deg; animation-delay: -36.5s; }
 
 @keyframes kidoFloat {
     0%, 100% { transform: translateY(0) rotate(var(--r, 0deg)); }
