@@ -302,6 +302,11 @@
 .kido-art-92 { --r: -2deg; animation-delay: -69.0s; }
 .kido-art-93 { --r: 3deg; animation-delay: -69.8s; }
 .kido-art-94 { --r: -4deg; animation-delay: -70.5s; }
+.kido-art-95 { --r: 2deg; animation-delay: -71.3s; }
+.kido-art-96 { --r: -2deg; animation-delay: -72.1s; }
+.kido-art-97 { --r: 2deg; animation-delay: -72.9s; }
+.kido-art-98 { --r: -2deg; animation-delay: -73.7s; }
+.kido-art-99 { --r: 2deg; animation-delay: -74.5s; }
 
 @keyframes kidoFloat {
     0%, 100% { transform: translateY(0) rotate(var(--r, 0deg)); }
